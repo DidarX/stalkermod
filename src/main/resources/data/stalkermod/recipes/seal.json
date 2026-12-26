@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "stalkermod:page"
+  },
+  {
+   "item": "stalkermod:page"
+  },
+  {
+   "item": "stalkermod:page"
+  },
+  {
+   "item": "stalkermod:page"
+  },
+  {
+   "item": "stalkermod:page"
+  }
+ ],
+ "result": {
+  "item": "stalkermod:seal"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "roar": {
+  "subtitle": "subtitles.stalkermod.roar",
+  "sounds": [
+   "stalkermod:roar"
+  ]
+ },
+ "scream": {
+  "subtitle": "subtitles.stalkermod.scream",
+  "sounds": [
+   "stalkermod:scream"
+  ]
+ },
+ "breath": {
+  "subtitle": "subtitles.stalkermod.breath",
+  "sounds": [
+   "stalkermod:breath1",
+   "stalkermod:breath2",
+   "stalkermod:breath3"
+  ]
+ },
+ "step": {
+  "subtitle": "subtitles.stalkermod.step",
+  "sounds": [
+   "stalkermod:step1",
+   "stalkermod:step2",
+   "stalkermod:step3"
+  ]
+ },
+ "ambient": {
+  "subtitle": "subtitles.stalkermod.ambient",
+  "sounds": [
+   "stalkermod:ambient1",
+   "stalkermod:ambient2",
+   "stalkermod:ambient3"
+  ]
+ }
+}
